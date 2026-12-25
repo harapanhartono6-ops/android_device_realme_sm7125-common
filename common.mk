@@ -85,7 +85,7 @@ PRODUCT_PACKAGES += \
     Parts
 
 # Dalvik configs
-$(call inherit-product, frameworks/native/build/phone-xhdpi-8192-dalvik-heap.mk)
+$(call inherit-product, frameworks/native/build/phone-xhdpi-6144-dalvik-heap.mk)
 
 # Display
 PRODUCT_PACKAGES += \
@@ -194,7 +194,6 @@ PRODUCT_PACKAGES += \
 
 # Recovery 
 PRODUCT_PACKAGES += \
-    init.recovery.qcom.sh \
     init.recovery.qcom.rc \
     init.recovery.usb.rc
 
@@ -520,7 +519,6 @@ WITH_SU := true
 
 ## Viper4Android
 PRODUCT_PACKAGES += \
-    ViPER4Android
 
 # ==========================================
 # Performance Optimization
@@ -579,8 +577,6 @@ PRODUCT_PACKAGES += \
     android.hardware.audio@5.0.vendor \
     android.hardware.audio@6.0.vendor \
     android.hardware.authsecret@1.0.vendor \
-    android.hardware.automotive.audiocontrol@1.0.vendor \
-    android.hardware.automotive.audiocontrol@2.0.vendor \
     android.hardware.automotive.can@1.0.vendor \
     android.hardware.automotive.evs@1.0.vendor \
     android.hardware.automotive.evs@1.1.vendor \
@@ -674,11 +670,6 @@ PRODUCT_PACKAGES += \
     android.hardware.usb@1.0.vendor \
     android.hardware.usb@1.1.vendor \
     android.hardware.usb@1.2.vendor \
-    android.hardware.vibrator@1.0.vendor \
-    android.hardware.vibrator@1.1.vendor \
-    android.hardware.vibrator@1.2.vendor \
-    android.hardware.vibrator@1.3.vendor \
-    android.hardware.vr@1.0.vendor \
     android.hardware.weaver@1.0.vendor \
     android.hardware.wifi.hostapd@1.0.vendor \
     android.hardware.wifi.hostapd@1.1.vendor \

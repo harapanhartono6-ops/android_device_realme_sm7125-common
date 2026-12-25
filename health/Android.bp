@@ -35,7 +35,6 @@ cc_binary {
     vintf_fragments: ["android.hardware.health-service.realme_sm7125.xml"],
 
     overrides: [
-        "android.hardware.health-service.qti",
         "charger",
     ],
 
